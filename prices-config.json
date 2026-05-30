@@ -1,0 +1,42 @@
+[
+  {
+    "id": "waec",
+    "name": "WAEC",
+    "fullName": "West African Examinations Council",
+    "description": "The premier examination body in West Africa, providing quality and reliable educational assessment.",
+    "color": "blue",
+    "officialUrl": "https://www.waecdirect.org",
+    "pinPrice": 5400,
+    "costPrice": 5140
+  },
+  {
+    "id": "neco",
+    "name": "NECO",
+    "fullName": "National Examinations Council",
+    "description": "Nigeria's national examination body for secondary school students.",
+    "color": "green",
+    "officialUrl": "https://result.neco.gov.ng",
+    "pinPrice": 2300,
+    "costPrice": 2000
+  },
+  {
+    "id": "nabteb",
+    "name": "NABTEB",
+    "fullName": "National Business and Technical Examinations Board",
+    "description": "Focused on craft and technical level examinations in Nigeria.",
+    "color": "orange",
+    "officialUrl": "https://eworld.nabteb.gov.ng",
+    "pinPrice": 1000,
+    "costPrice": 820
+  },
+  {
+    "id": "waec-verification",
+    "name": "WAEC Verification",
+    "fullName": "WAEC Result Verification PIN",
+    "description": "Used for verifying WAEC results for institutions and organizations.",
+    "color": "purple",
+    "officialUrl": "https://www.waecdirect.org",
+    "pinPrice": 3650,
+    "costPrice": 3500
+  }
+]
